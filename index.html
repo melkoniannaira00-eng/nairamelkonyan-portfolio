@@ -477,12 +477,52 @@ header {
 .project-image video {
   width: 100%;
   height: 100%;
-  object-fit: cover;
-  transition: transform .7s ease;
+  object-fit: contain;
+  object-position: center;
+  background: #211712;
+  transition: none;
 }
 
 .project-card:hover .project-image video {
-  transform: scale(1.045);
+  transform: none;
+}
+
+.maison-project-image {
+  background: #211712;
+}
+
+/* Live website previews for the custom web projects */
+.live-site-preview {
+  background: #e8dfd3;
+}
+
+.live-site-preview iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  background: #f5f1ea;
+  pointer-events: none;
+}
+
+.project-visit-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: -12px 0 30px;
+  padding-bottom: 5px;
+  border-bottom: 1px solid var(--brown);
+  color: var(--dark);
+  font-size: 10px;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+  transition: color .25s ease, border-color .25s ease;
+}
+
+.project-visit-link:hover {
+  color: #a2764e;
+  border-color: #a2764e;
 }
 
 .project-image::after {
@@ -1240,135 +1280,97 @@ footer {
       </div>
 
       <p>
-        A selection of Shopify storefronts and landing-page projects.
-        Select a project to explore it.
+        A selection of e-commerce stores, campaign landing pages,
+        and custom websites. Select any project to visit the live website.
       </p>
     </div>
 
     <div class="projects-grid">
 
-      <!-- MAISON BAG — video preview -->
+      <!-- 01 / MAISON BAG -->
       <article class="project-card reveal">
-        <a class="project-image"
+        <a class="project-image maison-project-image"
            href="https://naira-melqonyan-a461x7a1.myshopify.com/"
-           target="_blank" rel="noopener noreferrer">
-
-          <video
-            autoplay
-            muted
-            loop
-            playsinline
-            preload="metadata"
+           target="_blank" rel="noopener noreferrer"
+           aria-label="Open Maison Bag Shopify store">
+          <video autoplay muted loop playsinline preload="metadata"
             aria-label="Maison Bag store walkthrough video preview"
             poster="https://cdn.shopify.com/s/files/1/0855/6190/1298/files/61_Cyme_Alezan-5277_2000x2800px_889b53a1-2ce6-44cf-93c1-75a12038a5b4.webp?v=1790679242">
-
-            <source
-              src="https://cdn.shopify.com/videos/c/o/v/a06f783830a1416b97d8be0c81825753.mp4"
-              type="video/mp4">
-
+            <source src="https://cdn.shopify.com/videos/c/o/v/a06f783830a1416b97d8be0c81825753.mp4" type="video/mp4">
             Your browser does not support HTML video.
           </video>
-
-          <div class="project-overlay">
-            <strong>Maison Bag</strong>
-            <span>Explore ↗</span>
-          </div>
+          <div class="project-overlay"><strong>Limited Edition — Maison Bag</strong><span>Explore ↗</span></div>
         </a>
-
         <div class="project-info">
-          <div>
-            <h3>Luxury e-commerce storefront</h3>
-            <p>A fashion-inspired shopping experience.</p>
-          </div>
-          <div class="project-tags">
-            <span>Shopify</span>
-            <span>Design</span>
-          </div>
+          <div><h3>Full Shopify store</h3><p>Luxury e-commerce storefront, custom sections and product pages.</p></div>
+          <div class="project-tags"><span>Shopify</span><span>Liquid</span><span>HTML & CSS</span></div>
         </div>
+        <a class="project-visit-link" href="https://naira-melqonyan-a461x7a1.myshopify.com/" target="_blank" rel="noopener noreferrer">View Website ↗</a>
       </article>
 
+      <!-- 02 / THE PRIVATE SALE -->
       <article class="project-card reveal">
-        <a class="project-image"
-           href="https://naira-melqonyan-a461x7a1.myshopify.com/pages/the-private-sale"
-           target="_blank" rel="noopener noreferrer">
-
-          <img
-            src="https://cdn.shopify.com/s/files/1/0855/6190/1298/files/f91a73e3fb5f26ade5b60e27f1733203.jpg?v=1791198142"
-            alt="The Private Sale landing page project"
-            loading="lazy">
-
-          <div class="project-overlay">
-            <strong>The Private Sale</strong>
-            <span>Explore ↗</span>
-          </div>
+        <a class="project-image" href="https://naira-melqonyan-a461x7a1.myshopify.com/pages/the-private-sale" target="_blank" rel="noopener noreferrer" aria-label="Open The Private Sale landing page">
+          <img src="https://cdn.shopify.com/s/files/1/0855/6190/1298/files/f91a73e3fb5f26ade5b60e27f1733203.jpg?v=1791198142" alt="The Private Sale landing page project" loading="lazy">
+          <div class="project-overlay"><strong>The Private Sale</strong><span>Explore ↗</span></div>
         </a>
-
         <div class="project-info">
-          <div>
-            <h3>Exclusive sale landing page</h3>
-            <p>A focused product campaign concept.</p>
-          </div>
-          <div class="project-tags">
-            <span>Landing page</span>
-            <span>Liquid</span>
-          </div>
+          <div><h3>Exclusive sale landing page</h3><p>A focused product campaign concept.</p></div>
+          <div class="project-tags"><span>Landing page</span><span>Shopify</span></div>
         </div>
+        <a class="project-visit-link" href="https://naira-melqonyan-a461x7a1.myshopify.com/pages/the-private-sale" target="_blank" rel="noopener noreferrer">View Website ↗</a>
       </article>
 
+      <!-- 03 / LIMITED OFFERS -->
       <article class="project-card reveal">
-        <a class="project-image"
-           href="https://naira-melqonyan-a461x7a1.myshopify.com/pages/limited-offers"
-           target="_blank" rel="noopener noreferrer">
-
-          <img
-            src="https://cdn.shopify.com/s/files/1/0855/6190/1298/files/69_Cyme_Mini_Cremisi-5980_2000x2800px_ce2cef0d-97c7-43f0-935f-2645d8743295.webp?v=1793045329"
-            alt="Limited Offers landing page project"
-            loading="lazy">
-
-          <div class="project-overlay">
-            <strong>Limited Offers</strong>
-            <span>Explore ↗</span>
-          </div>
+        <a class="project-image" href="https://naira-melqonyan-a461x7a1.myshopify.com/pages/limited-offers" target="_blank" rel="noopener noreferrer" aria-label="Open Limited Offers landing page">
+          <img src="https://cdn.shopify.com/s/files/1/0855/6190/1298/files/69_Cyme_Mini_Cremisi-5980_2000x2800px_ce2cef0d-97c7-43f0-935f-2645d8743295.webp?v=1793045329" alt="Limited Offers landing page project" loading="lazy">
+          <div class="project-overlay"><strong>Limited Offers</strong><span>Explore ↗</span></div>
         </a>
-
         <div class="project-info">
-          <div>
-            <h3>Limited-time campaign</h3>
-            <p>A product-led promotional page.</p>
-          </div>
-          <div class="project-tags">
-            <span>Shopify</span>
-            <span>Campaign</span>
-          </div>
+          <div><h3>Promotional landing page</h3><p>A product-led limited-time campaign.</p></div>
+          <div class="project-tags"><span>Shopify</span><span>Campaign</span></div>
         </div>
+        <a class="project-visit-link" href="https://naira-melqonyan-a461x7a1.myshopify.com/pages/limited-offers" target="_blank" rel="noopener noreferrer">View Website ↗</a>
       </article>
 
+      <!-- 04 / SONA & ARMAN -->
       <article class="project-card reveal">
-        <a class="project-image"
-           href="https://naira-melqonyan-a461x7a1.myshopify.com/"
-           target="_blank" rel="noopener noreferrer">
-
-          <img
-            src="https://cdn.shopify.com/s/files/1/0855/6190/1298/files/61_Cyme_Alezan-5277_2000x2800px_889b53a1-2ce6-44cf-93c1-75a12038a5b4.webp?v=1790679242"
-            alt="Product visual presentation project"
-            loading="lazy">
-
-          <div class="project-overlay">
-            <strong>Product Storytelling</strong>
-            <span>Explore ↗</span>
-          </div>
+        <a class="project-image live-site-preview" href="https://invitelle.github.io/invitelle-design-/" target="_blank" rel="noopener noreferrer" aria-label="Open Sona and Arman wedding invitation website">
+          <iframe src="https://invitelle.github.io/invitelle-design-/" title="Sona and Arman wedding invitation website preview" loading="lazy" tabindex="-1" aria-hidden="true"></iframe>
+          <div class="project-overlay"><strong>Sona & Arman</strong><span>Explore ↗</span></div>
         </a>
-
         <div class="project-info">
-          <div>
-            <h3>Product visual presentation</h3>
-            <p>Editorial imagery and refined product styling.</p>
-          </div>
-          <div class="project-tags">
-            <span>Visual design</span>
-            <span>E-commerce</span>
-          </div>
+          <div><h3>Wedding invitation website</h3><p>An elegant digital invitation with event details and RSVP.</p></div>
+          <div class="project-tags"><span>Web Design</span><span>HTML & CSS</span></div>
         </div>
+        <a class="project-visit-link" href="https://invitelle.github.io/invitelle-design-/" target="_blank" rel="noopener noreferrer">View Website ↗</a>
+      </article>
+
+      <!-- 05 / INVITELLE CAFE -->
+      <article class="project-card reveal">
+        <a class="project-image live-site-preview" href="https://invitelle.github.io/CAFE/" target="_blank" rel="noopener noreferrer" aria-label="Open Invitelle Cafe website">
+          <iframe src="https://invitelle.github.io/CAFE/" title="Invitelle Cafe website preview" loading="lazy" tabindex="-1" aria-hidden="true"></iframe>
+          <div class="project-overlay"><strong>Invitelle Café</strong><span>Explore ↗</span></div>
+        </a>
+        <div class="project-info">
+          <div><h3>Café website</h3><p>A welcoming café website with menu and brand presentation.</p></div>
+          <div class="project-tags"><span>Web Design</span><span>Responsive</span></div>
+        </div>
+        <a class="project-visit-link" href="https://invitelle.github.io/CAFE/" target="_blank" rel="noopener noreferrer">View Website ↗</a>
+      </article>
+
+      <!-- 06 / KISS DESIGN -->
+      <article class="project-card reveal">
+        <a class="project-image live-site-preview" href="https://invitelle.github.io/handmade-candles/" target="_blank" rel="noopener noreferrer" aria-label="Open KISS DESIGN handmade candles website">
+          <iframe src="https://invitelle.github.io/handmade-candles/" title="KISS DESIGN handmade candles website preview" loading="lazy" tabindex="-1" aria-hidden="true"></iframe>
+          <div class="project-overlay"><strong>KISS DESIGN</strong><span>Explore ↗</span></div>
+        </a>
+        <div class="project-info">
+          <div><h3>Handmade candles website</h3><p>A product-focused website for a handmade candle brand.</p></div>
+          <div class="project-tags"><span>Web Design</span><span>Product Layout</span></div>
+        </div>
+        <a class="project-visit-link" href="https://invitelle.github.io/handmade-candles/" target="_blank" rel="noopener noreferrer">View Website ↗</a>
       </article>
 
     </div>
